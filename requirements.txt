@@ -22,7 +22,7 @@ psycopg[binary]==3.3.6
 ptyprocess==0.7.0
 pygments==2.21.0
 PyJWT==2.15.1
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 pytz==2026.5
 PyYAML==6.0.3
 quiffen==3.0.0
