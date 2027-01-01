@@ -18,13 +18,13 @@ PasteDeploy==3.1.0
 pexpect==4.9.0
 pickleshare==0.7.5
 prompt-toolkit==3.0.53
-psycopg[binary]==3.3.9
+psycopg[binary]==3.3.11
 ptyprocess==0.7.0
-pygments==2.21.0
+pygments==2.21.1
 PyJWT==2.15.1
 python-dateutil==2.9.0.post0
 pytz==2026.6
-PyYAML==6.0.4
+PyYAML==6.0.5
 quiffen==3.0.0
 requests==2.34.2
 scikit-learn==1.9.1
@@ -33,4 +33,4 @@ simplegeneric==0.8.1
 six==1.17.0
 traitlets==5.16.1
 uritemplate==4.2.0
-wcwidth==0.9.5
+wcwidth==0.9.6
